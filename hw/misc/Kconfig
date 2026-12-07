@@ -137,6 +137,9 @@ config FSL_IMX8MP_CCM
 config STM32_RCC
     bool
 
+config STM32F1XX_RCC
+    bool
+
 config STM32F2XX_SYSCFG
     bool
 
